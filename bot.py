@@ -171,35 +171,46 @@ def _get(url: str, **kw) -> requests.Response:
     return r
 
 
-def fetch_dou() -> list[Job]:
-    out = []
-    for url in config.DOU_FEEDS:
-        out += parse_dou_rss(_get(url).text)
+def _each(items, load, label: str) -> list[Job]:
+    """
+    Завантажує кожну сторінку окремо: одна невдала сторінка не ламає весь сайт.
+    Помилка всього джерела — лише якщо не вдалося жодної сторінки.
+    """
+    out, errors = [], []
+    for item in items:
+        try:
+            got = load(item)
+            print(f"   {label} ✓ {len(got):>3}  {item}")
+            out += got
+        except Exception as exc:
+            print(f"   {label} ✗ {item}: {exc}", file=sys.stderr)
+            errors.append(exc)
+    if errors and len(errors) == len(items):
+        raise errors[0]
     return out
+
+
+def fetch_dou() -> list[Job]:
+    return _each(config.DOU_FEEDS, lambda u: parse_dou_rss(_get(u).text), "DOU")
 
 
 def fetch_djinni() -> list[Job]:
-    out = []
-    for url in config.DJINNI_FEEDS:
-        out += parse_djinni_rss(_get(url).text)
-    return out
+    return _each(config.DJINNI_FEEDS, lambda u: parse_djinni_rss(_get(u).text), "Djinni")
 
 
 def fetch_workua() -> list[Job]:
-    out = []
-    for url in config.WORKUA_PAGES:
-        out += parse_workua_html(_get(url).text, url)
+    def load(url):
         time.sleep(1)  # не навантажуємо сайт
-    return out
+        return parse_workua_html(_get(url).text, url)
+    return _each(config.WORKUA_PAGES, load, "Work.ua")
 
 
 def fetch_robota() -> list[Job]:
-    out = []
-    for q in config.ROBOTA_QUERIES:
+    def load(q):
         r = _get("https://api.robota.ua/vacancy/search",
                  params={"keyWords": q, "cityId": config.ROBOTA_CITY_ID, "count": 40})
-        out += parse_robota_json(r.json())
-    return out
+        return parse_robota_json(r.json())
+    return _each(config.ROBOTA_QUERIES, load, "robota.ua")
 
 
 SOURCES = {
