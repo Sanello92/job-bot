@@ -39,4 +39,5 @@ jobs:
           git config user.email "jobbot@users.noreply.github.com"
           [ -f seen.json ] || exit 0
           git add seen.json
-          git diff --cached --quiet || (git commit -m "Update seen vacancies" && git push)
+          git diff --cached --quiet || git commit -m "Update seen vacancies"
+          git pull --rebase -X theirs origin main && git push
