@@ -357,12 +357,14 @@
 "robota:11236559",
 "robota:11236558",
 "robota:10797067",
-"dup:qaengineer|гіоцкпголовнийінформаційнообчислювальнийцентр"
+"dup:qaengineer|гіоцкпголовнийінформаційнообчислювальнийцентр",
+"djinni:765404",
+"dup:djinni:765404"
 ],
 "fails": {
 "dou": 0,
 "djinni": 0,
-"workua": 1,
+"workua": 0,
 "robota": 0
 }
 }
