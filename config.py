@@ -48,15 +48,7 @@ DJINNI_FEEDS = [
 
 # work.ua: сторінки пошуку. Формат: https://www.work.ua/jobs-<місто>-<запит>/
 # Місто: kyiv, remote (віддалено). Пробіл у запиті — це "+".
-WORKUA_PAGES = [
-    "https://www.work.ua/jobs-kyiv-frontend/",
-    "https://www.work.ua/jobs-remote-frontend/",
-    "https://www.work.ua/jobs-kyiv-html+css/",
-    "https://www.work.ua/jobs-remote-html+css/",
-    "https://www.work.ua/jobs-kyiv-full+stack/",
-    "https://www.work.ua/jobs-remote-full+stack/",
-    "https://www.work.ua/jobs-kyiv-верстальник/",
-]
+WORKUA_PAGES = []
 
 # robota.ua: пошукові запити до їхнього API. cityId: 1 = Київ, 0 = вся Україна.
 ROBOTA_QUERIES = ["frontend", "front-end", "верстальник", "fullstack", "full stack", "html"]
