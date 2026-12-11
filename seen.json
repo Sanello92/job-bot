@@ -518,12 +518,24 @@
 "dou:382496",
 "dup:ainativefullstacknetdeveloper|newground",
 "djinni:861928",
-"dup:djinni:861928"
+"dup:djinni:861928",
+"dou:382439",
+"dup:frontenddeveloper|deepknowledgegroup",
+"dou:382632",
+"dup:fullstackdevelopercreatio|kyivstartech",
+"dou:379270",
+"dup:fullstackdevelopernodejsreact|yalpgames",
+"dou:379390",
+"dup:middlefullstackdeveloperainative|holywatertech",
+"djinni:859819",
+"dup:djinni:859819",
+"djinni:733296",
+"dup:djinni:733296"
 ],
 "fails": {
 "dou": 0,
 "djinni": 0,
 "workua": 0,
-"robota": 1
+"robota": 2
 }
 }
