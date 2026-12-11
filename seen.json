@@ -506,12 +506,24 @@
 "robota:11393320",
 "dup:графічнийдизайнер|academyofadvancedaesthetics",
 "robota:9150639",
-"dup:pythondeveloper|kranvagnteam"
+"dup:pythondeveloper|kranvagnteam",
+"dou:382544",
+"dup:senioriifullstackengineerfrontendheavy|preply",
+"dou:376064",
+"dup:seniorfullstackengineerbackendheavycrm|preply",
+"djinni:862061",
+"dup:djinni:862061",
+"dou:382618",
+"dup:juniorfullstackdevelopertypescriptnodejs|advancedsoftwaredevelopmentasdteam",
+"dou:382496",
+"dup:ainativefullstacknetdeveloper|newground",
+"djinni:861928",
+"dup:djinni:861928"
 ],
 "fails": {
 "dou": 0,
 "djinni": 0,
 "workua": 0,
-"robota": 0
+"robota": 1
 }
 }
