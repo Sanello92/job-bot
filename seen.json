@@ -709,12 +709,20 @@
 "robota:11360006",
 "dup:composersounddesigner|artmanstudio",
 "robota:11013219",
-"dup:uiuxдизайнер|азов12табригадаспеціальногопризначеннянгу"
+"dup:uiuxдизайнер|азов12табригадаспеціальногопризначеннянгу",
+"dou:383467",
+"dup:seniorfullstackengineer|futuremedia",
+"dou:276290",
+"dup:frontenddeveloperreact|memcrab",
+"dou:383476",
+"dup:fullstackdeveloper|coaxsoftware",
+"djinni:863378",
+"dup:djinni:863378"
 ],
 "fails": {
 "dou": 0,
 "djinni": 0,
 "workua": 0,
-"robota": 0
+"robota": 1
 }
 }
