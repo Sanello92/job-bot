@@ -717,12 +717,14 @@
 "dou:383476",
 "dup:fullstackdeveloper|coaxsoftware",
 "djinni:863378",
-"dup:djinni:863378"
+"dup:djinni:863378",
+"dou:380599",
+"dup:seniorfullstackengineer5137|ciklum"
 ],
 "fails": {
 "dou": 0,
 "djinni": 0,
 "workua": 0,
-"robota": 1
+"robota": 2
 }
 }
