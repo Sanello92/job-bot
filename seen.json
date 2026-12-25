@@ -754,12 +754,16 @@
 "robota:11412929",
 "dup:викладачробототехнікитапрограмування|robocode",
 "dou:383695",
-"dup:ainativefullstacknetdeveloperawsappstudio|newground"
+"dup:ainativefullstacknetdeveloperawsappstudio|newground",
+"dou:380243",
+"dup:fullstacksoftwareengineerсилиоборониукраїни|1йокремийцентрбпс",
+"robota:11384032",
+"dup:дизайнерпрезентаційверстальник|птахимадяра414таокремабригадаударнихбезпілотнихавіаційнихсистем"
 ],
 "fails": {
 "dou": 0,
 "djinni": 0,
 "workua": 0,
-"robota": 2
+"robota": 0
 }
 }
