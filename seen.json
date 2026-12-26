@@ -760,12 +760,14 @@
 "robota:11384032",
 "dup:дизайнерпрезентаційверстальник|птахимадяра414таокремабригадаударнихбезпілотнихавіаційнихсистем",
 "robota:11448856",
-"dup:juniorfrontenddeveloper|techvanta"
+"dup:juniorfrontenddeveloper|techvanta",
+"robota:11420585",
+"dup:графічнийдизайнердляwebsiteконтентунерозробка|marvinvisual"
 ],
 "fails": {
 "dou": 0,
 "djinni": 0,
 "workua": 0,
-"robota": 1
+"robota": 0
 }
 }
