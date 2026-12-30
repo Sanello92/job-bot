@@ -787,12 +787,14 @@
 "dou:383839",
 "dup:fullstackengineerbackendfocused|boosters",
 "djinni:863900",
-"dup:djinni:863900"
+"dup:djinni:863900",
+"dou:383941",
+"dup:aifullstackengineercreativetechteam|holywatertech"
 ],
 "fails": {
 "dou": 0,
 "djinni": 0,
 "workua": 0,
-"robota": 0
+"robota": 1
 }
 }
