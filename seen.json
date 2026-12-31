@@ -793,12 +793,16 @@
 "dou:359693",
 "dup:fullstackengineeringinternshipaifirsttrack|stellarstech",
 "dou:383944",
-"dup:fullstackengineerjstsnodejsremotelocationeuuk|uitop"
+"dup:fullstackengineerjstsnodejsremotelocationeuuk|uitop",
+"dou:383999",
+"dup:seniorfullstackengineertypescriptrust|beetroot",
+"robota:11452035",
+"dup:seniorfullstackdevelopertypescriptnodejsreactphp|netpeak"
 ],
 "fails": {
 "dou": 0,
 "djinni": 0,
 "workua": 0,
-"robota": 2
+"robota": 0
 }
 }
